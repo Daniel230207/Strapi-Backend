@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "peliculas",
+  "info": {
+    "singularName": "pelicula",
+    "pluralName": "peliculas",
+    "displayName": "pelicula"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "cartelera": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Fecha_de_la_pelicula": {
+      "type": "string",
+      "required": true
+    },
+    "duracion": {
+      "type": "biginteger",
+      "required": true
+    },
+    "titulo_pelicula": {
+      "type": "string",
+      "required": true
+    },
+    "Descripcion": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

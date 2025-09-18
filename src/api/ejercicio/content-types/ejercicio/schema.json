@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "ejercicios",
+  "info": {
+    "singularName": "ejercicio",
+    "pluralName": "ejercicios",
+    "displayName": "Ejercicio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "imagen_de_perfil": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "notificaciones": {
+      "type": "biginteger",
+      "required": true
+    },
+    "fila": {
+      "type": "boolean",
+      "required": true
+    }
+  }
+}
